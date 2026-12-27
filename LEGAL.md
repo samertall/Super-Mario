@@ -4,7 +4,7 @@
 
 ## Project status
 
-Super Dario: The Crown Conduit is an independent, unofficial, noncommercial fan game by [ChetasLua](https://github.com/ChetasLua). It is free to play. It is not an official product, and the project does not claim affiliation, sponsorship, approval or authorization from any third-party rights holder.
+Super Dario: The Crown Conduit is an independent, unofficial, noncommercial fan game by [Samer Tallauze](https://www.samertall.com/). It is free to play. It is not an official product, and the project does not claim affiliation, sponsorship, approval or authorization from any third-party rights holder.
 
 Third-party characters, likenesses, designs, names, trademarks and other protected material remain the property of their respective rights holders. The maintainer does not claim ownership of those elements or the authority to license them. This applies to the game, screenshots and downloads, including earlier versions.
 
@@ -33,4 +33,4 @@ GitHub hosts the repository, downloads and online game. GitHub Pages [logs visit
 
 The game is provided as is, without warranties to the extent permitted by law. Nothing in this notice excludes rights or protections that cannot legally be waived.
 
-[report]: https://github.com/ChetasLua/super-mario-realism/issues/new?template=rights.yml
+[report]: https://github.com/samertall/Super-Mario/issues/new?template=rights.yml

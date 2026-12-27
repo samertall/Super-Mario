@@ -39,7 +39,7 @@ The entire 3D game fits in [one HTML file](index.html). That includes the render
 
 ---
 
-An unofficial, noncommercial fan game by [ChetasLua](https://github.com/ChetasLua). No affiliation with or endorsement by any third-party rights holder. Publication does not grant a reuse license. [Rights, credits, privacy & reporting](LEGAL.md).
+An unofficial, noncommercial fan game by [Samer Tallauze](https://www.samertall.com/). No affiliation with or endorsement by any third-party rights holder. Publication does not grant a reuse license. [Rights, credits, privacy & reporting](LEGAL.md).
 
 [play]: https://super-mario.samertall.com/
 [download]: https://raw.githubusercontent.com/samertall/Super-Mario/main/index.html
