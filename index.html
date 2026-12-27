@@ -58,6 +58,67 @@ See LEGAL.md in the project repository for rights, reporting and privacy informa
   @keyframes sdrLight{from{transform:translateX(-83%)}to{transform:translateX(142%)}}
   #sdr-boot-status{color:#c3c9cd;font-size:clamp(13px,1.51vmin,16px);max-width:min(32ch,85vw);line-height:1.5;letter-spacing:.006em}
   #sdr-boot-retry{cursor:pointer;font-size:15px;font-family:inherit;padding:12px 30px;font-weight:720;letter-spacing:.01em;border-radius:11px;border:0;background:#ffca59;color:#37200c}
+#sdr-boot-overlay{background:linear-gradient(0deg,#061416 0%,#08171df2 14%,#08171d00 55%),url(cover.jpg) center center/cover no-repeat,#0d1a20;justify-content:flex-end;padding-bottom:max(5vh,env(safe-area-inset-bottom));gap:12px}
+#sdr-boot-overlay .sdr-boot-title,#sdr-boot-overlay .sdr-boot-seal{display:none}
+#sdr-boot-overlay:has(#sdr-boot-retry:not([hidden])){background-color:#061416;background-blend-mode:normal,soft-light;justify-content:center;padding:16px}
+#sdr-boot-overlay:has(#sdr-boot-retry:not([hidden])) .sdr-boot-title{display:block;color:#ffda86}
+#sdr-boot-overlay #sdr-boot-status{color:#fff;max-width:min(42ch,90vw);text-shadow:0 2px 5px black}
+@media(orientation:portrait){#sdr-boot-overlay{background-size:100% 100%,100% auto;justify-content:center;padding:54vw 0 0}}
+#sdr-hud-root #sdr-title-overlay .cc-nav{z-index:3}
+#sdr-title-overlay .cc-tools #field-help{font-size:14px;font-weight:650}
+#field-help b{border:1.5px solid;border-radius:50%;width:17px;line-height:17px}
+#sdr-title-overlay .cc-brief{margin:1.8vh auto 2.6vh;line-height:1.35;max-width:32ch}
+#sdr-title-overlay .cc-chapters{width:100%;margin-top:3.6vh}
+#sdr-title-overlay .cc-jumps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,.8vw,16px);margin-top:1.4vh}
+#sdr-title-overlay .cc-jumps button{
+ position:relative;isolation:isolate;overflow:hidden;justify-content:flex-start;align-items:flex-end;
+ padding:0 0 .75em .8em;border:1px solid #ffedbd59;border-radius:13px;height:clamp(64px,11vh,132px);
+ background:#123336;box-shadow:0 5px 14px #0004;color:white;font-weight:750;font-size:clamp(12px,min(1.15vw,1.95vh),20px)}
+#sdr-title-overlay .cc-jumps button:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#06141720 20%,#07141af5 100%),var(--scene) center/cover;transition:transform .35s}
+#sdr-title-overlay .cc-jumps button:is(:hover,:focus-visible){border-color:#ffcf66;color:#ffdc84;transform:translateY(-3px)}
+#sdr-title-overlay .cc-jumps button:is(:hover,:focus-visible):before{transform:scale(1.09)}
+#sdr-title-overlay .cc-jumps button span{position:absolute;top:7px;left:8px;background:#05151ce6;color:#ffdb89;padding:4px 6px;border-radius:5px;font-size:11px}
+#sdr-title-overlay .cc-jumps button:after{content:"›";margin-left:auto;margin-right:.65em;color:#ffdb89}
+#sdr-title-overlay #sdr-btn-play{width:100%;border-radius:14px}
+#sdr-title-overlay #cc-title{width:87%}
+#sdr-hud-root #sdr-modal-card,#sdr-hud-root #sdr-lab-drawer,#field-guide{background:linear-gradient(145deg,#153338f7,#0b161efa 74%);border:1px solid #ffe4ae50;box-shadow:0 18px 70px #0007;color:#fff6df}
+#field-guide{box-sizing:border-box;width:min(530px,94vw);max-height:92dvh;padding:clamp(16px,3vw,32px);border-radius:22px;pointer-events:auto;touch-action:pan-y;overflow:auto}
+#field-guide::backdrop{background:#020b11bb;backdrop-filter:blur(6px)}
+#field-guide h2{font-size:24px;margin:0 0 18px}
+#field-guide .cc-bindings{font-size:14px;gap:10px 24px}
+#field-guide .cc-bindings div{border-bottom:1px solid #ffffff20;padding:5px 0}
+#field-guide .cc-cue{display:block;color:#d6e3e2;line-height:1.5;font-size:14px;margin:18px 0}
+#field-guide button{width:100%;border:none;background:#ffcb61;color:#31200d;padding:13px;border-radius:12px;font-family:inherit;cursor:pointer;font-size:16px;font-weight:700}
+@media(max-width:500px){#field-guide .cc-bindings{grid-template-columns:1fr;gap:4px}}
+@media(min-aspect-ratio:103/100) and (max-height:680px){
+ #sdr-title-overlay .cc-launch{margin-top:5vh}
+ #sdr-title-overlay .cc-brief,#sdr-title-overlay .cc-keys{display:none}
+ #sdr-title-overlay .cc-choose{margin-top:3vh}
+ #sdr-title-overlay .cc-jumps button{height:clamp(44px,13vh,68px);padding:0 0 7px 6px;font-size:11px}
+ #sdr-title-overlay .cc-jumps button span,#sdr-title-overlay .cc-jumps button:after{display:none}
+ #sdr-title-overlay .cc-chapters{width:max(100%,244px);margin-top:2vh}
+ #sdr-title-overlay .cc-tools span,#sdr-title-overlay .cc-tools kbd{display:none}
+ #sdr-title-overlay .cc-tools button{height:40px;min-width:40px}
+}
+@media(max-aspect-ratio:10299/10000){
+ #sdr-title-overlay #cc-title{width:var(--lg);top:max(9vh,66px)}
+ #sdr-title-overlay .cc-choose{top:auto;bottom:max(3vh,env(safe-area-inset-bottom));left:5%;width:90%}
+ #sdr-title-overlay .cc-brief{display:none}
+ #sdr-title-overlay .cc-jumps button{height:clamp(56px,9vh,98px)}
+ #sdr-title-overlay .cc-chapters{margin-top:2.5vh}
+ #sdr-title-overlay .cc-jumps button:after{display:none}
+ #sdr-title-overlay .cc-tools{gap:5px}
+ #sdr-title-overlay .cc-mission{gap:5px}
+ #sdr-title-overlay .cc-byline{max-width:40vw}
+ #sdr-title-overlay .cc-tools button{min-width:39px;height:40px}
+}
+@media(pointer:coarse){#sdr-touch-controls{--pad:clamp(44px,11vh,58px)}#sdr-touch-controls .sdr-touch-btn.jump{box-shadow:inset 0 1px 3px #fff8,0 3px 12px #0006}}
+@media(prefers-reduced-motion:reduce){#sdr-hud-root *,#sdr-hud-root *:before{transition:none!important}}
+#sdr-hud-root #sdr-modal-card{box-sizing:border-box;border-radius:22px;padding:clamp(12px,3vh,32px) clamp(10px,2vw,32px);max-height:90dvh;overflow:auto;touch-action:pan-y}
+#sdr-hud-root #sdr-modal-card .cc-bindings{width:100%}
+#sdr-hud-root #sdr-modal-card button:focus-visible,#field-guide button:focus-visible{outline:3px solid #fce3a1;outline-offset:3px}
+#sdr-hud-root #sdr-lab-drawer .sdr-chip.active{background:#ffcf70;color:#2a1a0a;text-shadow:none}
+@media(min-aspect-ratio:103/100) and (max-height:510px){#field-guide{padding:15px 22px}#field-guide h2{margin-bottom:8px;font-size:20px}#field-guide .cc-bindings{grid-template-columns:1fr 1fr;gap:3px 18px;font-size:12px}#field-guide .cc-cue{margin:8px 0;font-size:12px}}
 </style>
 </head>
 <body>
@@ -978,6 +1039,7 @@ See LEGAL.md in the project repository for rights, reporting and privacy informa
     _inputBound = true;
 
     global.addEventListener('keydown', function (e) {
+      if(global.document?.getElementById('field-guide')?.open)return;
       if (_isEditableTarget(e.target)||e.repeat) return;
       const code = e.code;
       if(code==='F2'||(SDR.AudioHUD?.labOpen && code==='Escape'))return;
@@ -39950,19 +40012,19 @@ void main(){vec2 p=vW.xz;float n=texture(uNoise,p*.21+vS*3.).r*.6+texture(uNoise
      <header class="cc-nav">
       <div class="cc-mission">${crest}<div><span>Crown Works</span><small class="cc-byline">Unofficial fan game by Samer Tallauze</small></div></div>
       <div class="cc-tools">
-       <button id="cc-audio" aria-label="Sound on" title="Toggle sound">${SVG_SOUND_ON}</button>
+       <button id="field-help" aria-haspopup="dialog" aria-label="How to play" title="How to play"><b aria-hidden="true">?</b><span>How to play</span></button><button id="cc-audio" aria-label="Sound on" title="Toggle sound">${SVG_SOUND_ON}</button>
        <button id="sdr-btn-title-lab" aria-label="Open Workshop" title="Open Workshop">${SVG_LAB} <span>Workshop</span><kbd>F2</kbd></button>
       </div>
      </header>
      <div class="cc-launch">
       <h1 id="cc-title" aria-label="Super Dario">${emblem}</h1>
-      <p class="cc-brief">Get the three cores back. Drop Krag’s bridge. Try not to work overtime.</p>
+      <p class="cc-brief">Recover three cores and bring down Krag’s bridge.</p>
       <div class="cc-choose">
-       <button id="sdr-btn-play">${playIcon}<strong>Start shift</strong><kbd>${enterIcon}</kbd></button>
+       <button id="sdr-btn-play">${playIcon}<strong>Start game</strong><kbd>${enterIcon}</kbd></button>
        <nav class="cc-chapters" aria-label="Start from a worksite">
-        <div class="cc-divider">Choose a worksite</div>
+        <div class="cc-divider">Jump to a level</div>
         <div class="cc-jumps">
-        ${['Aqueduct','Viaduct','Foundry'].map((s,i)=>`<button data-start-zone="${i}" aria-label="Play worksite ${i+1}: ${s}"><span>0${i+1}</span>${s}</button>`).join('')}
+        ${['Aqueduct','Viaduct','Foundry'].map((s,i)=>`<button style="--scene:url('images/${s.toLowerCase()}.jpg')" data-start-zone="${i}" aria-label="Play worksite ${i+1}: ${s}"><span>0${i+1}</span>${s}</button>`).join('')}
         </div>
        </nav>
       </div>
@@ -41534,6 +41596,22 @@ void main(){vec2 p=vW.xz;float n=texture(uNoise,p*.21+vS*3.).r*.6+texture(uNoise
 
     _wireStudy();
     _els.labDrawer.inert=true;
+    const guide=doc.createElement('dialog');
+    guide.id='field-guide';
+    guide.setAttribute('aria-labelledby','field-heading');
+    root.append(guide);
+    const help=doc.getElementById('field-help');
+    help.onclick=()=>{
+      guide.innerHTML='<h2 id="field-heading">How to play</h2>'+moveList()+
+        '<form method="dialog"><button autofocus>Back to menu</button></form>';
+      guide.showModal();
+    };
+    guide.addEventListener('click',event=>{
+      if(event.target===guide){
+        const r=guide.getBoundingClientRect();
+        if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)guide.close();
+      }
+    });
     // Wire Title Buttons
     const btnPlay = doc.getElementById('sdr-btn-play');
     if (btnPlay) {
@@ -41850,6 +41928,7 @@ void main(){vec2 p=vW.xz;float n=texture(uNoise,p*.21+vS*3.).r*.6+texture(uNoise
 
     // Capture-phase F2 shortcut toggles Workshop cleanly without hijacking debugView
     global.addEventListener('keydown', function (e) {
+      if(global.document?.getElementById('field-guide')?.open)return;
       if(e.code==='KeyC'&&!e.repeat&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&
          (_labOpen||State.mode==='playing')&&!e.target?.closest?.('input,textarea,[contenteditable="true"]')){
         e.preventDefault();
@@ -41889,6 +41968,7 @@ void main(){vec2 p=vW.xz;float n=texture(uNoise,p*.21+vS*3.).r*.6+texture(uNoise
     if (!Events) return;
 
     Events.on('pad:confirm',function(){
+      if(global.document?.getElementById('field-guide')?.open){global.document.getElementById('field-guide').close();return}
       if(_labOpen){_toggleLab(false);return}
       if(State.mode==='title')global.document.getElementById('sdr-btn-play')?.click();
       else if(!_els.modalBackdrop.inert)_els.modalCard.querySelector('.sdr-btn-primary')?.click();
