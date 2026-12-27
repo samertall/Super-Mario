@@ -1,0 +1,24 @@
+name: Rights and attribution
+description: Flag a rights concern or request a credit correction from the maintainer.
+title: "[Rights] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Do not post personal information, private correspondence, identity documents, signatures or confidential evidence. This form is for informal review by the maintainer, not formal legal notices.
+        For reports to GitHub, see its [copyright policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy) or [trademark policy](https://docs.github.com/en/site-policy/content-removal-policies/github-trademark-policy).
+  - type: input
+    id: location
+    attributes:
+      label: Where is the material?
+      description: Give a public link, file path, release version or a short description of the scene.
+      placeholder: "Example: README, second screenshot"
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: What should the maintainer review?
+      description: Identify the material, describe the concern and tell us the change you are requesting. Include only information suitable for public posting.
+    validations:
+      required: true

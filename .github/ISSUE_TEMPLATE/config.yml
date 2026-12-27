@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Copyright reports to GitHub
+    url: https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy
+    about: Read the formal copyright notice and counter-notice process.
+  - name: Trademark reports to GitHub
+    url: https://docs.github.com/en/site-policy/content-removal-policies/github-trademark-policy
+    about: Read how to submit a trademark concern directly to GitHub.
